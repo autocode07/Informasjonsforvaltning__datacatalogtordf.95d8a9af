@@ -340,11 +340,4 @@ class Dataset(Resource):
 
     def _access_rights_comments_to_graph(self: Dataset) -> None:
         if getattr(self, "access_rights_comments", None):
-            for _access_rights_comment in self._access_rights_comments:
-                self._g.add(
-                    (
-                        URIRef(self.identifier),
-                        DCATNO.accessRightsComment,
-                        URIRef(_access_rights_comment),
-                    )
-                )
+            pass
